@@ -61,11 +61,12 @@
         bottom: max(12px, env(safe-area-inset-bottom));
         display: flex;
         align-items: center;
-        justify-content: space-between;
+        justify-content: space-evenly;
+        gap: 0;
         width: calc(100% - 32px);
         max-width: 398px;
         height: 32px;
-        padding: 0 8px;
+        padding: 0 6px;
         box-sizing: border-box;
         transform: translateX(-50%);
         border: 3px solid #1D4ED8;
@@ -75,9 +76,9 @@
 
       .footer-item {
         display: grid;
-        width: 24px;
+        width: auto;
         height: 24px;
-        flex: 0 0 24px;
+        flex: 1 1 0%;
         place-items: center;
         color: #64748B;
       }
