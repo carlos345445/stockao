@@ -39,14 +39,34 @@
         background: #F4F6F9;
       }
 
+      .floating-footer {
+        position: fixed;
+        z-index: 20;
+        left: 50%;
+        bottom: 16px;
+        width: 100%;
+        max-width: 768px;
+        height: 16px;
+        box-sizing: border-box;
+        transform: translateX(-50%);
+        border: 1px solid #E2E8F0;
+        border-radius: 9999px;
+        background: #FFFFFF;
+      }
+
       @media (min-width: 769px) {
         body {
           background: #E5E7EB;
+        }
+
+        .floating-footer {
+          display: none;
         }
       }
     </style>
   </head>
   <body>
     <main class="app-shell"></main>
+    <div class="floating-footer" aria-hidden="true"></div>
   </body>
 </html>
