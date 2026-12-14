@@ -59,14 +59,42 @@
         left: 50%;
         right: auto;
         bottom: max(12px, env(safe-area-inset-bottom));
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
         width: calc(100% - 32px);
         max-width: 398px;
         height: 32px;
+        padding: 0 8px;
         box-sizing: border-box;
         transform: translateX(-50%);
         border: 3px solid #1D4ED8;
         border-radius: 9999px;
         background: #FFFFFF;
+      }
+
+      .footer-item {
+        display: grid;
+        width: 24px;
+        height: 24px;
+        flex: 0 0 24px;
+        place-items: center;
+        color: #64748B;
+      }
+
+      .footer-item[aria-current="page"] {
+        color: #0F2942;
+      }
+
+      .footer-item svg {
+        display: block;
+        width: 14px;
+        height: 14px;
+        fill: none;
+        stroke: currentColor;
+        stroke-width: 1.8;
+        stroke-linecap: round;
+        stroke-linejoin: round;
       }
 
       @media (min-width: 769px) {
@@ -78,6 +106,22 @@
   </head>
   <body>
     <main class="app-shell"></main>
-    <div class="floating-footer" aria-hidden="true"></div>
+    <nav class="floating-footer" aria-label="Navegação principal">
+      <span class="footer-item" aria-label="Casa" aria-current="page">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7"/><path d="M5 9v12h14V9"/><path d="M9 21v-7h6v7"/></svg>
+      </span>
+      <span class="footer-item" aria-label="Carteira">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="15" rx="2"/><path d="M3 8h15a3 3 0 0 1 3 3v2h-5a2 2 0 0 1 0-4h5"/><path d="M16 13h.01"/></svg>
+      </span>
+      <span class="footer-item" aria-label="Mercado">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10h18l-2-6H5l-2 6Z"/><path d="M5 10v10h14V10"/><path d="M9 20v-6h6v6"/><path d="M3 10a3 3 0 0 0 6 0 3 3 0 0 0 6 0 3 3 0 0 0 6 0"/></svg>
+      </span>
+      <span class="footer-item" aria-label="Partilhar">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.7 10.7 6.6-4.4M8.7 13.3l6.6 4.4"/></svg>
+      </span>
+      <span class="footer-item" aria-label="Perfil">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>
+      </span>
+    </nav>
   </body>
 </html>
